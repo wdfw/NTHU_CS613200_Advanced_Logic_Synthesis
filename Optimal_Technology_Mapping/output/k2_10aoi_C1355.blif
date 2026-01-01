@@ -1,0 +1,476 @@
+.model result
+.inputs a b c d e f g h i j k l m n o p q r s t u v w x y z a0 b0 c0 d0 e0 f0 g0 h0 i0 j0 k0 l0 m0 n0 o0 
+.outputs p0 q0 r0 s0 t0 u0 v0 w0 x0 y0 z0 a1 b1 c1 d1 e1 f1 g1 h1 i1 j1 k1 l1 m1 n1 o1 p1 q1 r1 s1 t1 u1 
+.names a new_n313_LUT p0
+10 1
+01 1
+.names b new_n317_LUT q0
+10 1
+01 1
+.names c new_n321_LUT r0
+10 1
+01 1
+.names d new_n325_LUT s0
+10 1
+01 1
+.names e new_n332_LUT t0
+10 1
+01 1
+.names f new_n336_LUT u0
+10 1
+01 1
+.names g new_n340_LUT v0
+10 1
+01 1
+.names h new_n344_LUT w0
+10 1
+01 1
+.names i new_n351_LUT x0
+10 1
+01 1
+.names j new_n355_LUT y0
+10 1
+01 1
+.names k new_n359_LUT z0
+10 1
+01 1
+.names l new_n363_LUT a1
+10 1
+01 1
+.names m new_n369_LUT b1
+10 1
+01 1
+.names n new_n373_LUT c1
+10 1
+01 1
+.names o new_n377_LUT d1
+10 1
+01 1
+.names p new_n381_LUT e1
+10 1
+01 1
+.names q new_n397_LUT f1
+10 1
+01 1
+.names r new_n401_LUT g1
+10 1
+01 1
+.names s new_n405_LUT h1
+10 1
+01 1
+.names t new_n409_LUT i1
+10 1
+01 1
+.names u new_n414_LUT j1
+10 1
+01 1
+.names v new_n418_LUT k1
+10 1
+01 1
+.names w new_n422_LUT l1
+10 1
+01 1
+.names x new_n426_LUT m1
+10 1
+01 1
+.names y new_n432_LUT n1
+10 1
+01 1
+.names z new_n436_LUT o1
+10 1
+01 1
+.names a0 new_n440_LUT p1
+10 1
+01 1
+.names b0 new_n444_LUT q1
+10 1
+01 1
+.names c0 new_n451_LUT r1
+10 1
+01 1
+.names d0 new_n455_LUT s1
+10 1
+01 1
+.names e0 new_n459_LUT t1
+10 1
+01 1
+.names f0 new_n463_LUT u1
+10 1
+01 1
+.names new_n110_LUT new_n312_LUT new_n313_LUT
+11 1
+.names new_n226_LUT new_n312_LUT new_n317_LUT
+11 1
+.names new_n204_LUT new_n312_LUT new_n321_LUT
+01 1
+.names new_n175_LUT new_n312_LUT new_n325_LUT
+11 1
+.names new_n110_LUT new_n331_LUT new_n332_LUT
+11 1
+.names new_n226_LUT new_n331_LUT new_n336_LUT
+11 1
+.names new_n204_LUT new_n331_LUT new_n340_LUT
+01 1
+.names new_n175_LUT new_n331_LUT new_n344_LUT
+11 1
+.names new_n110_LUT new_n350_LUT new_n351_LUT
+11 1
+.names new_n226_LUT new_n350_LUT new_n355_LUT
+11 1
+.names new_n204_LUT new_n350_LUT new_n359_LUT
+01 1
+.names new_n175_LUT new_n350_LUT new_n363_LUT
+11 1
+.names new_n110_LUT new_n368_LUT new_n369_LUT
+11 1
+.names new_n226_LUT new_n368_LUT new_n373_LUT
+11 1
+.names new_n204_LUT new_n368_LUT new_n377_LUT
+01 1
+.names new_n175_LUT new_n368_LUT new_n381_LUT
+11 1
+.names new_n147_LUT new_n396_LUT new_n397_LUT
+11 1
+.names new_n310_LUT new_n396_LUT new_n401_LUT
+11 1
+.names new_n262_LUT new_n396_LUT new_n405_LUT
+11 1
+.names new_n290_LUT new_n396_LUT new_n409_LUT
+11 1
+.names new_n147_LUT new_n413_LUT new_n414_LUT
+11 1
+.names new_n310_LUT new_n413_LUT new_n418_LUT
+11 1
+.names new_n262_LUT new_n413_LUT new_n422_LUT
+11 1
+.names new_n290_LUT new_n413_LUT new_n426_LUT
+11 1
+.names new_n147_LUT new_n431_LUT new_n432_LUT
+11 1
+.names new_n310_LUT new_n431_LUT new_n436_LUT
+11 1
+.names new_n262_LUT new_n431_LUT new_n440_LUT
+11 1
+.names new_n290_LUT new_n431_LUT new_n444_LUT
+11 1
+.names new_n147_LUT new_n450_LUT new_n451_LUT
+11 1
+.names new_n310_LUT new_n450_LUT new_n455_LUT
+11 1
+.names new_n262_LUT new_n450_LUT new_n459_LUT
+11 1
+.names new_n290_LUT new_n450_LUT new_n463_LUT
+11 1
+.names new_n80_LUT new_n107_LUT new_n110_LUT
+10 1
+01 1
+.names new_n234_LUT new_n311_LUT new_n312_LUT
+11 1
+.names new_n213_LUT new_n223_LUT new_n226_LUT
+10 1
+01 1
+.names new_n183_LUT new_n201_LUT new_n204_LUT
+10 1
+01 1
+.names new_n154_LUT new_n172_LUT new_n175_LUT
+10 1
+01 1
+.names new_n234_LUT new_n330_LUT new_n331_LUT
+11 1
+.names new_n348_LUT new_n349_LUT new_n350_LUT
+11 1
+.names new_n348_LUT new_n367_LUT new_n368_LUT
+11 1
+.names new_n119_LUT new_n144_LUT new_n147_LUT
+10 1
+01 1
+.names new_n393_LUT new_n395_LUT new_n396_LUT
+11 1
+.names new_n298_LUT new_n307_LUT new_n310_LUT
+10 1
+01 1
+.names new_n241_LUT new_n259_LUT new_n262_LUT
+10 1
+01 1
+.names new_n269_LUT new_n287_LUT new_n290_LUT
+10 1
+01 1
+.names new_n228_LUT new_n393_LUT new_n413_LUT
+11 1
+.names new_n205_LUT new_n430_LUT new_n431_LUT
+11 1
+.names new_n430_LUT new_n449_LUT new_n450_LUT
+11 1
+.names new_n74_LUT new_n77_LUT new_n80_LUT
+00 1
+11 1
+.names new_n95_LUT new_n104_LUT new_n107_LUT
+00 1
+11 1
+.names new_n147_LUT new_n233_LUT new_n234_LUT
+10 1
+.names new_n291_LUT new_n310_LUT new_n311_LUT
+10 1
+.names new_n192_LUT new_n210_LUT new_n213_LUT
+00 1
+11 1
+.names new_n217_LUT new_n220_LUT new_n223_LUT
+00 1
+11 1
+.names new_n177_LUT new_n180_LUT new_n183_LUT
+00 1
+11 1
+.names new_n192_LUT new_n198_LUT new_n201_LUT
+00 1
+11 1
+.names new_n148_LUT new_n151_LUT new_n154_LUT
+00 1
+11 1
+.names new_n163_LUT new_n169_LUT new_n172_LUT
+00 1
+11 1
+.names new_n310_LUT new_n329_LUT new_n330_LUT
+01 1
+.names new_n147_LUT new_n233_LUT new_n348_LUT
+00 1
+.names new_n291_LUT new_n310_LUT new_n349_LUT
+11 1
+.names new_n310_LUT new_n329_LUT new_n367_LUT
+11 1
+.names new_n113_LUT new_n116_LUT new_n119_LUT
+10 1
+01 1
+.names new_n122_LUT new_n141_LUT new_n144_LUT
+00 1
+11 1
+.names new_n226_LUT new_n392_LUT new_n393_LUT
+00 1
+.names new_n204_LUT new_n394_LUT new_n395_LUT
+01 1
+.names new_n292_LUT new_n295_LUT new_n298_LUT
+00 1
+11 1
+.names new_n256_LUT new_n304_LUT new_n307_LUT
+00 1
+11 1
+.names new_n235_LUT new_n238_LUT new_n241_LUT
+00 1
+11 1
+.names new_n247_LUT new_n256_LUT new_n259_LUT
+00 1
+11 1
+.names new_n263_LUT new_n266_LUT new_n269_LUT
+00 1
+11 1
+.names new_n275_LUT new_n284_LUT new_n287_LUT
+00 1
+11 1
+.names new_n204_LUT new_n227_LUT new_n228_LUT
+11 1
+.names new_n176_LUT new_n204_LUT new_n205_LUT
+10 1
+.names new_n226_LUT new_n392_LUT new_n430_LUT
+10 1
+.names new_n204_LUT new_n448_LUT new_n449_LUT
+11 1
+.names g0 o0 new_n74_LUT
+11 1
+.names a e new_n77_LUT
+10 1
+01 1
+.names new_n83_LUT new_n92_LUT new_n95_LUT
+10 1
+01 1
+.names new_n98_LUT new_n101_LUT new_n104_LUT
+10 1
+01 1
+.names new_n230_LUT new_n232_LUT new_n233_LUT
+00 1
+.names new_n262_LUT new_n290_LUT new_n291_LUT
+10 1
+.names new_n186_LUT new_n189_LUT new_n192_LUT
+10 1
+01 1
+.names b f new_n210_LUT
+10 1
+01 1
+.names new_n163_LUT new_n214_LUT new_n217_LUT
+10 1
+01 1
+.names j n new_n220_LUT
+00 1
+11 1
+.names i0 o0 new_n177_LUT
+11 1
+.names c g new_n180_LUT
+10 1
+01 1
+.names new_n104_LUT new_n195_LUT new_n198_LUT
+10 1
+01 1
+.names j0 o0 new_n148_LUT
+11 1
+.names d h new_n151_LUT
+10 1
+01 1
+.names new_n157_LUT new_n160_LUT new_n163_LUT
+10 1
+01 1
+.names new_n92_LUT new_n166_LUT new_n169_LUT
+10 1
+01 1
+.names new_n262_LUT new_n290_LUT new_n329_LUT
+01 1
+.names g h new_n113_LUT
+10 1
+01 1
+.names e f new_n116_LUT
+00 1
+11 1
+.names q u new_n122_LUT
+10 1
+01 1
+.names new_n131_LUT new_n138_LUT new_n141_LUT
+10 1
+01 1
+.names new_n389_LUT new_n391_LUT new_n392_LUT
+00 1
+.names new_n110_LUT new_n175_LUT new_n394_LUT
+10 1
+.names l0 o0 new_n292_LUT
+11 1
+.names r v new_n295_LUT
+10 1
+01 1
+.names new_n250_LUT new_n253_LUT new_n256_LUT
+10 1
+01 1
+.names new_n284_LUT new_n301_LUT new_n304_LUT
+10 1
+01 1
+.names m0 o0 new_n235_LUT
+11 1
+.names s w new_n238_LUT
+10 1
+01 1
+.names new_n131_LUT new_n244_LUT new_n247_LUT
+10 1
+01 1
+.names n0 o0 new_n263_LUT
+11 1
+.names t x new_n266_LUT
+10 1
+01 1
+.names new_n119_LUT new_n272_LUT new_n275_LUT
+10 1
+01 1
+.names new_n278_LUT new_n281_LUT new_n284_LUT
+10 1
+01 1
+.names new_n110_LUT new_n175_LUT new_n227_LUT
+11 1
+.names new_n110_LUT new_n175_LUT new_n176_LUT
+00 1
+.names new_n110_LUT new_n175_LUT new_n448_LUT
+01 1
+.names i m new_n83_LUT
+10 1
+01 1
+.names new_n86_LUT new_n89_LUT new_n92_LUT
+10 1
+01 1
+.names s t new_n98_LUT
+10 1
+01 1
+.names q r new_n101_LUT
+00 1
+11 1
+.names new_n207_LUT new_n229_LUT new_n230_LUT
+01 1
+.names new_n176_LUT new_n231_LUT new_n232_LUT
+11 1
+.names y z new_n186_LUT
+00 1
+11 1
+.names a0 b0 new_n189_LUT
+00 1
+11 1
+.names h0 o0 new_n214_LUT
+11 1
+.names k o new_n195_LUT
+10 1
+01 1
+.names e0 f0 new_n157_LUT
+10 1
+01 1
+.names c0 d0 new_n160_LUT
+00 1
+11 1
+.names l p new_n166_LUT
+10 1
+01 1
+.names new_n125_LUT new_n128_LUT new_n131_LUT
+10 1
+01 1
+.names new_n132_LUT new_n135_LUT new_n138_LUT
+00 1
+11 1
+.names new_n147_LUT new_n388_LUT new_n389_LUT
+00 1
+.names new_n385_LUT new_n390_LUT new_n391_LUT
+11 1
+.names k l new_n250_LUT
+10 1
+01 1
+.names i j new_n253_LUT
+00 1
+11 1
+.names z d0 new_n301_LUT
+10 1
+01 1
+.names a0 e0 new_n244_LUT
+10 1
+01 1
+.names b0 f0 new_n272_LUT
+10 1
+01 1
+.names o p new_n278_LUT
+10 1
+01 1
+.names m n new_n281_LUT
+00 1
+11 1
+.names w x new_n86_LUT
+10 1
+01 1
+.names u v new_n89_LUT
+00 1
+11 1
+.names new_n176_LUT new_n204_LUT new_n207_LUT
+00 1
+11 1
+.names new_n226_LUT new_n228_LUT new_n229_LUT
+00 1
+.names new_n204_LUT new_n226_LUT new_n231_LUT
+11 1
+.names c d new_n125_LUT
+10 1
+01 1
+.names a b new_n128_LUT
+00 1
+11 1
+.names k0 o0 new_n132_LUT
+11 1
+.names y c0 new_n135_LUT
+10 1
+01 1
+.names new_n386_LUT new_n387_LUT new_n388_LUT
+01 1
+.names new_n262_LUT new_n290_LUT new_n385_LUT
+00 1
+.names new_n147_LUT new_n310_LUT new_n390_LUT
+10 1
+.names new_n310_LUT new_n385_LUT new_n386_LUT
+11 1
+.names new_n311_LUT new_n330_LUT new_n387_LUT
+00 1

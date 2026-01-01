@@ -1,0 +1,51 @@
+.model result
+.inputs a b c d e f 
+.outputs g h i j k l m n 
+.names new_n15_LUT new_n18_LUT g
+00 1
+10 1
+01 1
+.names new_n18_LUT new_n20_LUT h
+00 1
+10 1
+01 1
+.names new_n18_LUT new_n22_LUT i
+00 1
+10 1
+01 1
+.names new_n18_LUT new_n24_LUT j
+00 1
+10 1
+01 1
+.names new_n15_LUT new_n26_LUT k
+00 1
+10 1
+01 1
+.names new_n20_LUT new_n26_LUT l
+00 1
+10 1
+01 1
+.names new_n22_LUT new_n26_LUT m
+00 1
+10 1
+01 1
+.names new_n24_LUT new_n26_LUT n
+00 1
+10 1
+01 1
+.names a b new_n15_LUT
+00 1
+.names c new_n17_LUT new_n18_LUT
+01 1
+.names a b new_n20_LUT
+10 1
+.names a b new_n22_LUT
+01 1
+.names a b new_n24_LUT
+11 1
+.names c new_n17_LUT new_n26_LUT
+11 1
+.names f new_n16_LUT new_n17_LUT
+01 1
+.names d e new_n16_LUT
+10 1

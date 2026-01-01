@@ -1,0 +1,14 @@
+編譯方法:
+    1.  進入本檔案夾 
+    2.  輸入make，會在./bin/產生執行檔map 
+    3.  使用執行檔map 
+執行方法:
+    格式: ./map -k X <input file> <output file>
+    -k: 指定X-fesiable input (每個點最多只有X個輸入)
+    input file: 要處理的blif檔案
+    output file: 使用Flow map演算法映射後的結果
+
+    例如在資料夾依序輸入下列指令:
+    $ make 
+    $ ./bin/map -k 6 ./testcase/10aoi_9symml.blif ./output/10aoi_9symml.blif
+    便會讀取./testcase/10aoi_9symml.blif，並產生結果至/output/10aoi_9symml.blif
